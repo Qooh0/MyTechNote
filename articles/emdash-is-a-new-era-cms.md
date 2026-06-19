@@ -11,7 +11,7 @@ tl;dr
 
 - Cloudflare が公開した EmDash は、Astro / TypeScript / Workers / D1 / R2 で作られた CMS。
 - 私は「今すぐ WordPress を置き換えるもの」ではなく、「これからの CMS の設計サンプル」として見るのがよさそうだと思っている。
-- 弊社では [Find goods](https://find-goods.net/) を EmDash で、[Glow Edit](https://www.glow-edit.com/) を WordPress で運用している。
+- 弊社では [Find goods](https://old-emdash.find-goods.net) を EmDash で、[Glow Edit](https://www.glow-edit.com/) を WordPress で運用している。
 - 面白いところは、サーバ運用、プラグイン、認証の 3 つを今っぽく作り直そうとしているところ。
 - 一方で、現時点では v0.1.0 preview なので、一般的な店舗サイトや企業サイトへいきなり入れるにはまだ早い。
 - お客さんから「どうしても使いたい」と言われたら納品はできるが、自分から積極的には勧めない。
@@ -22,7 +22,7 @@ Cloudflare の公式ブログでは「WordPress の精神的後継」みたい�
 ざっくり言うと、WordPress 的な CMS を Astro、TypeScript、Cloudflare Workers、D1、R2 の時代に作り直したものだ。
 
 弊社でも、実際に EmDash と WordPress の両方を運用している。
-EmDash 側は [Find goods](https://find-goods.net/) で、WordPress 側は [Glow Edit](https://www.glow-edit.com/) だ。
+EmDash 側は [Find goods](https://old-emdash.find-goods.net) で、WordPress 側は [Glow Edit](https://www.glow-edit.com/) だ。
 なのでこの記事は、単にリリースを見て「よさそう」と言っているというより、まだ浅いながらも両方を触っている立場からの感想になる。
 
 ただ、最初に釘を刺しておくと、私はこれを「WordPress を今すぐ倒すやつ」とは見ていない。
@@ -50,7 +50,7 @@ Cloudflare Workers で動かし、D1 を DB にして、R2 にメディアを置
 
 これは小規模サイトを大量に扱う人にはかなり魅力がある。
 
-たとえば弊社の [Find goods](https://find-goods.net/) は、プレゼントや自分へのご褒美向けの商品情報を載せるメディアとして EmDash で動かしている。
+たとえば弊社の [Find goods](https://old-emdash.find-goods.net) は、プレゼントや自分へのご褒美向けの商品情報を載せるメディアとして EmDash で動かしている。
 記事一覧、カテゴリ、検索、メディア表示があり、CMS として最低限ほしいものはすでに触れる。
 
 この手のサイトは、常に重い処理をし続けるというより、記事を公開して、読まれて、たまに更新するタイプに近い。
@@ -115,7 +115,7 @@ WordPress には長い歴史がある。
 美容系の記事メディアで、カテゴリ、記事一覧、検索、投稿管理、既存テーマ、プラグインまわりの選択肢が普通に効く。
 こういう「普通に記事を増やしていくメディア」では、WordPress の枯れた強さはまだかなり大きい。
 
-一方で、[Find goods](https://find-goods.net/) を EmDash で運用していると、きれいな設計とは別に、細かい問題がいろいろ出る。
+一方で、[Find goods](https://old-emdash.find-goods.net) を EmDash で運用していると、きれいな設計とは別に、細かい問題がいろいろ出る。
 管理画面の使い勝手、権限設計、バックアップ、移行、顧客への説明、障害時の復旧手順。
 CMS は「記事が保存できる」だけでは足りない。
 

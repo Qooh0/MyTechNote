@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/Qooh0/MyTechNote#readme",
   "devDependencies": {
-    "zenn-cli": "^0.4.8"
+    "zenn-cli": "^0.5.18"
   }
 }
